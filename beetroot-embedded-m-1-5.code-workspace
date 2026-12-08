@@ -1,6 +1,7 @@
 {
   "folders": [
-    { "path": "module_1_5_1_esp_ard_imp" }
+    { "path": "module_1_5_1_esp_ard_imp" },
+    { "path": "module_1_5_homework_1" }
   ],
   "settings": {
     "platformio-ide.activateProjectOnTextEditorChange": true
