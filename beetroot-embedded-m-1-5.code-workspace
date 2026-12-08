@@ -1,0 +1,8 @@
+{
+  "folders": [
+    { "path": "module_1_5_1_esp_ard_imp" }
+  ],
+  "settings": {
+    "platformio-ide.activateProjectOnTextEditorChange": true
+  }
+}
